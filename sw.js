@@ -1,5 +1,5 @@
 // odhikar.info offline support: the site keeps working without internet after the first visit.
-const VERSION = 'odhikar-2026-12-03-1';
+const VERSION = 'odhikar-2026-12-03-2';
 const CORE = ['/', '/index.html', '/manifest.webmanifest', '/icons/favicon.svg', '/icons/icon-192.png',
   '/data/provisions.json', '/data/situations.json', '/data/helplines.json',
   '/data/glossary.json', '/data/guidelines.json', '/data/official-text.json'];

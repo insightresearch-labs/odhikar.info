@@ -371,8 +371,6 @@ th{font-size:13px;color:var(--ink2);font-weight:600}
 .res a,.res button{display:block;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:14px 4px;color:var(--ink);font-size:17px;width:100%}
 .res small{display:block;color:var(--ink2);font-size:14px}
 .res h4{font-size:13px;color:var(--ink2);margin:16px 0 4px;font-weight:600}
-.cover{position:fixed;inset:0;z-index:100;background:#fff;color:#c7c7cc;display:none;place-items:center;font:14px/1.4 Arial,sans-serif}
-.cover.on{display:grid}
 footer{background:var(--bg2);color:var(--ink2);font-size:12px;line-height:1.45;padding:22px 0 30px;letter-spacing:-.01em}
 footer p{margin-bottom:10px}
 .fcols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;margin:18px 0}
@@ -389,7 +387,6 @@ footer p{margin-bottom:10px}
 .toast.on{opacity:1}
 @media(prefers-reduced-motion:no-preference){.hero .phone{animation:rise 1s cubic-bezier(.2,.8,.2,1) both}.hero .widget{animation:rise 1.2s .15s cubic-bezier(.2,.8,.2,1) both}}
 @media(max-width:900px){.fbot button{font-size:14px;padding:12px 6px;min-height:44px}}
-@media(max-width:430px){#themeBtn{display:none}}
 @media(max-width:400px){.brand{font-size:16px}}
 @media(max-width:380px){.gnav .wrap{gap:0}.ib{width:38px}.lang{padding:5px 8px}.brand{font-size:15px;gap:6px}.brand svg{width:16px;height:20px}}
 .ib{flex:none}
@@ -440,7 +437,6 @@ ol.tl>li.rv.in .n{transform:none}
   <button class="ib" id="searchBtn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m20 20-4.8-4.8"></path></svg></button>
   <button class="ib" id="themeBtn" aria-label="থিম: স্বয়ংক্রিয়"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17Z" fill="currentColor"></path></svg></button>
   <button class="lang" id="langBtn">EN</button>
-  <button class="ib" id="exitBtn" aria-label="Quick exit" title="Quick exit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
   <button class="ib burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h16M4 16h16"></path></svg></button>
  </div>
 </header>
@@ -472,7 +468,6 @@ and if the threat be to cause death or grievous hurt, or to cause the destructio
 <section class="sheet" id="sheet" role="dialog" aria-modal="true"></section>
 <section class="officer" id="officer" role="dialog" aria-modal="true"></section>
 <section class="srch" id="srch" role="dialog" aria-modal="true"><div class="wrap"><div class="row"><input type="search" id="q" autocomplete="off" placeholder="খুঁজুন: গ্রেফতার, জমি দখল, হুমকি, জামিন…"><button class="ib" id="qClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></div><div class="res" id="res"></div></div></section>
-<div class="cover" id="cover">&nbsp;</div>
 <div class="toast" id="toast"></div>
 <script>
 {
@@ -787,7 +782,7 @@ function about(){
   <div class="sec"><h2>${L('আমরা কারা','Who we are')}</h2><p style="font-size:19px">${L('odhikar.info একটি স্বাধীন, নির্দলীয় আইনি সচেতনতা উদ্যোগ। মানবাধিকার সংগঠন অধিকার (odhikar.org) বা কোনো রাজনৈতিক দল বা সরকারি সংস্থার সাথে এর কোনো সম্পর্ক নেই।','odhikar.info is an independent, non-partisan legal awareness project. It is not affiliated with the human rights organisation Odhikar (odhikar.org), any political party or any government body.')}</p></div>
   <div class="sec"><h2>${L('তথ্যের উৎস','Where the information comes from')}</h2><ul class="list dot"><li>${L('আইনের পাঠ হুবহু বাংলাদেশ আইন ওয়েবসাইট (bdlaws.minlaw.gov.bd) থেকে, ২০২৫ সালের সংশোধনীসহ।','Legal text is word for word from the Laws of Bangladesh website (bdlaws.minlaw.gov.bd), including the 2025 amendments.')}</li><li>${L('আদালতের নির্দেশনা সুপ্রিম কোর্টের প্রকাশিত রায় থেকে।','Court guidelines are from the Supreme Court’s published judgment.')}</li><li>${L('সহজ সারাংশ আমাদের লেখা; প্রকাশের আগে আইনজীবীর পর্যালোচনা চলছে।','Plain-language summaries are ours and are being reviewed by lawyers before launch.')}</li></ul></div>
   <div class="sec"><h2>${L('যা এখনও যাচাই হচ্ছে','Still being checked')}</h2><ul class="list dot"><li>${L('ফৌজদারি কার্যবিধি (সংশোধন) আইন, ২০২৬-এর চূড়ান্ত পাঠ বনাম ২০২৫ সালের অধ্যাদেশ।','Final text of the CrPC (Amendment) Act 2026 against the 2025 ordinance.')}</li><li>${L('সাইবার সুরক্ষা আইন, ২০২৬-এর তল্লাশি ও জব্দ সংক্রান্ত ধারা।','Search and seizure sections of the Cyber Security Act 2026.')}</li><li>${L('আইজিপি অভিযোগ সেল ও মানবাধিকার কমিশনের বর্তমান নম্বর।','Current numbers for the IGP Complaint Cell and the Human Rights Commission.')}</li></ul></div>
-  <div class="sec"><h2>${L('গোপনীয়তা','Privacy')}</h2><p style="font-size:19px">${L('কোনো অ্যাকাউন্ট নেই, কোনো বিজ্ঞাপন নেই। দিনে কতজন সাইটটি দেখছেন, শুধু সেই সংখ্যা গোনা হয় Cloudflare Web Analytics দিয়ে: কুকি ছাড়া, কোনো ব্যক্তিগত তথ্য না রেখে, আপনাকে আলাদা করে চিহ্নিত বা অনুসরণ না করে। ভাষা, থিম, ঘড়ির সময় ও চেকলিস্ট শুধু আপনার ফোনে থাকে। ওপরের ✕ বোতাম চাপলে সঙ্গে সঙ্গে পর্দা ফাঁকা হয়ে যাবে।','No accounts, no ads. We count only how many people visit each day, using Cloudflare Web Analytics: no cookies, no personal data, and no identifying or following you. Your language, theme, clock time and checklist stay only on your phone. The ✕ button at the top blanks the screen instantly.')}</p></div>
+  <div class="sec"><h2>${L('গোপনীয়তা','Privacy')}</h2><p style="font-size:19px">${L('কোনো অ্যাকাউন্ট নেই, কোনো বিজ্ঞাপন নেই। দিনে কতজন সাইটটি দেখছেন, শুধু সেই সংখ্যা গোনা হয় Cloudflare Web Analytics দিয়ে: কুকি ছাড়া, কোনো ব্যক্তিগত তথ্য না রেখে, আপনাকে আলাদা করে চিহ্নিত বা অনুসরণ না করে। ভাষা, থিম, ঘড়ির সময় ও চেকলিস্ট শুধু আপনার ফোনে থাকে।','No accounts, no ads. We count only how many people visit each day, using Cloudflare Web Analytics: no cookies, no personal data, and no identifying or following you. Your language, theme, clock time and checklist stay only on your phone.')}</p></div>
  </div></section>`;
 }
 /* ---------- courts & case journey ---------- */
@@ -1107,9 +1102,7 @@ document.addEventListener('click',async e=>{
  if(t.dataset&&t.dataset.jrole){S.jrole=t.dataset.jrole;const j=document.querySelector('.journey');if(j)j.dataset.role=S.jrole;document.querySelectorAll('#jseg button').forEach(b=>b.setAttribute('aria-pressed',b===t));return}
  if(t.dataset&&t.dataset.jump){e.preventDefault();const el=document.getElementById(t.dataset.jump);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});return}
  if(t.id==='fab'){go('emergency');return}
- if(t.id==='exitBtn'){$('#cover').classList.add('on');closeOfficer();closeSheet();closeSearch();try{history.replaceState(null,'',PATHS?'/':location.pathname)}catch(err){}document.title='New Tab';return}
 });
-$('#cover').addEventListener('dblclick',()=>{$('#cover').classList.remove('on');document.title='odhikar.info';route()});
 document.addEventListener('change',e=>{if(e.target&&e.target.dataset&&e.target.dataset.prep)prepUpd()});
 $('#scrim').addEventListener('click',()=>{closeSheet();closeSearch()});
 $('#q').addEventListener('input',search);

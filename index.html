@@ -1,6 +1,5 @@
 <!DOCTYPE html>
-<html lang="bn">
-<head>
+<html lang="bn"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>odhikar.info · আইন জানুন। অধিকার বুঝুন। নিরাপদ থাকুন।</title>
@@ -16,7 +15,7 @@
 <meta property="og:site_name" content="odhikar.info">
 <meta property="og:url" content="https://odhikar.info/">
 <meta property="og:title" content="odhikar.info · আইন জানুন। অধিকার বুঝুন। নিরাপদ থাকুন।">
-<meta property="og:description" content="বাংলাদেশের আইনে আপনার অধিকার, সহজ বাংলায়, আইনের ধারাসহ।">
+<meta property="og:description" content="বাংলাদেশের সংবিধান ও আইনে আপনার অধিকার, সহজ বাংলায়। পুলিশের তল্লাশি ও গ্রেফতার, হুমকি, জমি দখল, মিথ্যা মামলা, আদালত ও মামলার ধাপ। প্রতিটি কথার সাথে আইনের ধারা।">
 <meta property="og:image" content="https://odhikar.info/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -24,8 +23,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://odhikar.info/og-image.png">
 
+<script>window.ODHIKAR_PATHS=true</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <style>
 /* VOICE  calm, exact, civic: a product page for a right, not a pamphlet
    IDEA   an Apple-style product site where the product is your rights and the law card you show
@@ -229,7 +229,7 @@ input[type=datetime-local],input[type=search],.inp{font:inherit;font-size:17px;l
 .tile.half{grid-column:span 3;min-height:250px}
 @media(max-width:640px){.tile.half{grid-column:span 6;min-height:0}}
 .cc{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.cchip{font-size:13px;font-weight:600;padding:5px 10px;border-radius:99px;background:var(--bg);color:var(--link);border:1px solid var(--line);min-height:32px}
+.cchip{display:inline-flex;align-items:center;text-decoration:none!important;font-size:13px;font-weight:600;padding:5px 10px;border-radius:99px;background:var(--bg);color:var(--link);border:1px solid var(--line);min-height:32px}
 .kind h3{font-size:28px;margin:4px 0 10px}.kind small{font-weight:600;color:var(--ink2)}.kind p{font-size:17px;margin-bottom:8px}
 .kind.cr{border-top:4px solid var(--red)}.kind.cv{border-top:4px solid var(--link)}
 .ladder{display:grid;gap:0}
@@ -297,6 +297,9 @@ h2.ph{display:flex;align-items:center;gap:12px}h2.ph svg{width:30px;height:30px;
 .cbx path{stroke-dasharray:20;stroke-dashoffset:20}
 .cbx input:checked+svg path{stroke-dashoffset:0}
 .ck:has(input:checked)>span:last-child{color:var(--ink2);text-decoration:line-through;text-decoration-color:var(--line)}
+a.prov{color:inherit;text-decoration:none;display:block}
+.h1s{font-size:clamp(30px,4.4vw,50px)!important;line-height:1.15}
+.crumb{font-weight:600;margin-bottom:10px}.crumb a{color:var(--ink2)}
 .tgroup{font-size:clamp(20px,2.2vw,24px);font-weight:600;margin:6px 0 16px;color:var(--ink)}
 .tmore{margin:18px 0 46px}
 .tile .tl{font-size:14px;font-weight:600;color:var(--ink2);letter-spacing:.01em;margin-top:4px}
@@ -426,33 +429,98 @@ ol.tl>li.rv.in .n{transform:none}
 </style>
 </head>
 <body>
-<div class="ribbon" id="ribbon"></div>
+<div class="ribbon" id="ribbon">প্রিভিউ সংস্করণ: আইনের পাঠ সরকারি উৎস থেকে নেওয়া; সহজ সারাংশগুলো আইনজীবীর পর্যালোচনাধীন। <a href="#about">বিস্তারিত</a></div>
 <header class="gnav">
  <div class="wrap">
   <a class="brand" href="#home" aria-label="odhikar.info">
-   <svg viewBox="15 5 70 90" aria-hidden="true"><path d="M50 7 L17 19.5 V46 C17 67 31 83 50 92 C69 83 83 67 83 46 V19.5 Z" fill="currentColor"/><path d="M46.7 59Q42.5 59 39.2 57.1Q35.8 55.3 33.3 51.2Q30.9 47.2 29.4 40.5L35.2 39.2Q36.7 46.3 39.2 49.7Q41.8 53 46.2 53Q49.1 53 50.7 51.6Q52.2 50.2 52.2 47.8Q52.2 44.6 49.9 43.9Q50 44.3 50 44.7Q50 46.6 48.8 47.7Q47.6 48.9 45.7 48.9Q43.7 48.9 42.4 47.6Q41 46.2 41 44.2Q41 41.3 43.6 39.8Q43.2 38.9 42.4 38.2Q41.6 37.5 40.3 37H28V31.8H72V37H68.1V61.2H61.9Q60.5 59.2 59 57.8Q57.5 56.4 55.8 55.4Q54.4 56.9 52.2 58Q50 59 46.7 59ZM58.2 48.6Q58.2 49.7 58 50.8Q60.4 52.4 62 54.5Q61.9 53.6 61.9 52.8Q61.9 51.9 61.9 51V37H47.6Q48.4 37.8 48.9 38.7Q51.9 38.9 54 40.3Q56.1 41.6 57.1 43.8Q58.2 46 58.2 48.6Z" fill="var(--bg)"/></svg>
+   <svg viewBox="15 5 70 90" aria-hidden="true"><path d="M50 7 L17 19.5 V46 C17 67 31 83 50 92 C69 83 83 67 83 46 V19.5 Z" fill="currentColor"></path><path d="M46.7 59Q42.5 59 39.2 57.1Q35.8 55.3 33.3 51.2Q30.9 47.2 29.4 40.5L35.2 39.2Q36.7 46.3 39.2 49.7Q41.8 53 46.2 53Q49.1 53 50.7 51.6Q52.2 50.2 52.2 47.8Q52.2 44.6 49.9 43.9Q50 44.3 50 44.7Q50 46.6 48.8 47.7Q47.6 48.9 45.7 48.9Q43.7 48.9 42.4 47.6Q41 46.2 41 44.2Q41 41.3 43.6 39.8Q43.2 38.9 42.4 38.2Q41.6 37.5 40.3 37H28V31.8H72V37H68.1V61.2H61.9Q60.5 59.2 59 57.8Q57.5 56.4 55.8 55.4Q54.4 56.9 52.2 58Q50 59 46.7 59ZM58.2 48.6Q58.2 49.7 58 50.8Q60.4 52.4 62 54.5Q61.9 53.6 61.9 52.8Q61.9 51.9 61.9 51V37H47.6Q48.4 37.8 48.9 38.7Q51.9 38.9 54 40.3Q56.1 41.6 57.1 43.8Q58.2 46 58.2 48.6Z" fill="var(--bg)"></path></svg>
    <span id="brandName" class="wm">odhikar<i>.</i><em>info</em></span>
   </a>
-  <nav class="gl" id="gl" aria-label="Main"></nav>
-  <button class="ib" id="searchBtn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg></button>
-  <button class="ib" id="themeBtn" aria-label="Theme"></button>
+  <nav class="gl" id="gl" aria-label="Main"><a href="/emergency/">জরুরি</a><a href="/situations/">পরিস্থিতি</a><a href="/law/">অধিকার ও আইন</a><a href="/help/">প্রতিকার ও সাহায্য</a><a href="/learn/">শিখুন</a></nav>
+  <button class="ib" id="searchBtn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m20 20-4.8-4.8"></path></svg></button>
+  <button class="ib" id="themeBtn" aria-label="থিম: স্বয়ংক্রিয়"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17Z" fill="currentColor"></path></svg></button>
   <button class="lang" id="langBtn">EN</button>
-  <button class="ib" id="exitBtn" aria-label="Quick exit" title="Quick exit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-  <button class="ib burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h16M4 16h16"/></svg></button>
+  <button class="ib" id="exitBtn" aria-label="Quick exit" title="Quick exit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
+  <button class="ib burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8h16M4 16h16"></path></svg></button>
  </div>
 </header>
-<main id="main"><section class="wrap boot" style="padding:48px 22px">
- <h1 style="font-size:40px;color:#d70015;line-height:1.15">জরুরি সাহায্য<br><span style="font-size:24px">Emergency help</span></h1>
- <p style="font-size:19px;margin-top:16px">শান্ত থাকুন। হাত দৃশ্যমান রাখুন। দৌড় দেবেন না, বাধা দেবেন না।<br><span style="color:#6e6e73">Stay calm. Keep your hands visible. Don’t run or resist.</span></p>
- <p style="font-size:19px;margin-top:20px"><b>৯৯৯</b> জরুরি সেবা · Emergency<br><b>১৬৪৩০</b> বিনামূল্যে আইনি সহায়তা · Free legal aid<br><b>১০৯</b> নারী ও শিশু · Women and children<br><b>১০৯৮</b> শিশু হেল্পলাইন · Child helpline</p>
- <p style="margin-top:20px;color:#6e6e73">লোড হচ্ছে… Loading the full guide…</p>
-</section></main>
-<footer><div class="wrap" id="foot"></div></footer>
-<button class="pill red lg fab" id="fab"></button>
+<main id="main" data-pre="home" class="intro">
+ <section class="hero"><div class="wrap">
+  <h1 lang="en" class="wm" aria-label="odhikar.info">odhikar<i>.</i><em>info</em></h1>
+  <p class="sub"><span class="nw">আইন জানুন।</span> <span class="nw">অধিকার বুঝুন।</span> <span class="nw">নিরাপদ থাকুন।</span></p>
+  <div class="ctas"><a class="pill lg red" href="/emergency/">এখনই সাহায্য</a><a class="more" href="/situations/">সব পরিস্থিতি দেখুন</a></div>
+  <div class="stage">
+   <div class="phone"><div class="screen"><span class="tag">কেন odhikar.info</span><div class="big">আইন না জানলে ভয়। ভয় থেকে ভুল।</div><div class="en">অধিকার জানা থাকলে শান্ত থেকে সঠিক পদক্ষেপ নেওয়া যায়।</div><ul class="why"><li>ধারা উল্লেখ করে পুলিশ ও কর্মকর্তার সাথে কথা বলুন</li><li>সহজ বাংলায় আইন ও অধিকার জানুন</li><li>বিপদে কী করবেন, ধাপে ধাপে</li></ul><div class="cite">যখন দরকার, তখনই। আত্মবিশ্বাসের সাথে।</div><div class="bar"></div></div></div>
+   <div class="widget r"><small>আপনার অধিকার</small><b style="font-size:20px;display:block;margin:6px 0">আইনজীবীর সাথে কথা বলুন</b><small>সংবিধান ৩৩(১) · বিনামূল্যে: ১৬৪৩০</small></div>
+  </div>
+ </div></section>
+
+ <section class="band"><div class="wrap">
+  <div class="head"><div><h2 class="h2">কী ঘটছে?</h2><p class="lead">আপনার পরিস্থিতি বেছে নিন। প্রতিটি নির্দেশিকায় আছে আইন কী বলে, কী করবেন, আর প্রয়োজনে দেখানোর মতো আইনের ধারা।</p></div></div>
+  <h3 class="tgroup">পুলিশ: থামানো, তল্লাশি ও গ্রেফতার</h3>
+  <div class="tiles"><a class="tile half sos" href="/situation/phone-check/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"></rect><path d="M10.5 18.5h3"></path></svg><h3>আমার ফোন দেখতে চাইছে</h3><p>সংবিধান আপনার যোগাযোগের গোপনীয়তা রক্ষা করে। কী বলবেন জেনে নিন।</p><span class="go">নির্দেশিকা</span></a><a class="tile half sos" href="/situation/being-arrested/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="15" r="4"></circle><circle cx="17" cy="15" r="4"></circle><path d="M10 9.5c.6-1.2 1.2-2 2-2s1.4.8 2 2M7 11V9M17 11V9"></path></svg><h3>আমাকে গ্রেফতার করা হচ্ছে</h3><p>গ্রেফতার ও আটক সম্পর্কে রক্ষাকবচ · সংবিধান, অনুচ্ছেদ ৩৩</p><span class="go">নির্দেশিকা</span></a><a class="tile half sos" href="/situation/stopped-on-street/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4.5" r="2"></circle><path d="M10 21l2.5-6 2.5 2.5V21M8 12l2.5-4.5 4 1 2 3.5M10.5 7.5 9 13"></path></svg><h3>রাস্তায় পুলিশ আমাকে থামিয়েছে</h3><p>আইনের আশ্রয় লাভের অধিকার · সংবিধান, অনুচ্ছেদ ৩১</p><span class="go">নির্দেশিকা</span></a><a class="tile half sos" href="/situation/body-bag-search/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2.5"></rect><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg><h3>আমার শরীর বা ব্যাগ তল্লাশি করতে চাইছে</h3><p>নারীকে কেবল নারীই তল্লাশি করবেন · ফৌজদারি কার্যবিধি (CrPC), ধারা ৫২</p><span class="go">নির্দেশিকা</span></a></div>
+  <p class="tmore"><a class="more" href="/situations/">পুলিশ বিষয়ক সব নির্দেশিকা</a></p>
+  <h3 class="tgroup">জীবনের আরও আইনি বিষয়</h3>
+  <div class="tiles"><a class="tile half lt" href="/situation/threatened/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 2.5 20h19L12 3.5Z"></path><path d="M12 10v4.5M12 17.2v.3"></path></svg><small class="tl">হুমকি ও নিরাপত্তা</small><h3>কেউ আমাকে মারার বা ক্ষতি করার হুমকি দিচ্ছে</h3><p>হুমকি দেওয়া অপরাধ; প্রাণনাশের হুমকিতে ৭ বছর পর্যন্ত সাজা · দণ্ডবিধি ৫০৬</p><span class="go">নির্দেশিকা</span></a><a class="tile half lt" href="/situation/land-grab/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20 8 9l4 6 3-4 6 9Z"></path><circle cx="16.5" cy="5.5" r="2"></circle></svg><small class="tl">জমি ও সম্পত্তি</small><h3>কেউ আমার জমি দখল করছে বা দখলের হুমকি দিচ্ছে</h3><p>আদালতের আদেশ ছাড়া বৈধ দখলদারকে উচ্ছেদ করা যায় না · ভূমি অপরাধ আইন, ধারা ৭</p><span class="go">নির্দেশিকা</span></a><a class="tile half lt" href="/situation/false-case/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4"></path><path d="m10 12 5 5M15 12l-5 5"></path></svg><small class="tl">থানা, মামলা ও আদালত</small><h3>আমার নামে মিথ্যা মামলা হয়েছে</h3><p>মামলা মানেই দোষী নন। আগাম জামিন, মামলা বাতিল ও ক্ষতিপূরণের পথ জানুন।</p><span class="go">নির্দেশিকা</span></a><a class="tile half lt" href="/situation/summoned/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></svg><small class="tl">থানা, মামলা ও আদালত</small><h3>থানা থেকে দেখা করতে ডেকেছে</h3><p>ডাকা মানেই গ্রেফতার নয়; লিখিত নোটিশ চাইতে পারেন · ফৌজদারি কার্যবিধি ১৬০</p><span class="go">নির্দেশিকা</span></a></div>
+  <div class="soon"><span>শীঘ্রই আসছে</span><i>পরিবার, নারী ও শিশু</i><i>ডিজিটাল ও সাইবার</i><i>ভোক্তা অধিকার</i></div>
+ </div></section>
+
+ <section class="band alt"><div class="wrap">
+  <div class="head"><div><h2 class="h2">আইন কীভাবে চলে।</h2><p class="lead">আদালত, মামলা, মীমাংসা ও প্রস্তুতি: যা না জানলে ভয় লাগে, সহজ করে।</p></div></div>
+  <div class="tiles"><a class="tile half" href="/courts/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0L5 7Zm14 0-3 6a3 3 0 0 0 6 0l-3-6Z"></path></svg><h3>বিচার ব্যবস্থা কীভাবে কাজ করে</h3><p>গ্রাম আদালত থেকে আপিল বিভাগ: কোন আদালত কী করে, আর আপিল কোথায়।</p><span class="go">দেখুন</span></a>
+  <a class="tile half" href="/case-journey/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"></path></svg><h3>মামলার যাত্রা, ধাপে ধাপে</h3><p>এজাহার থেকে রায়: প্রতিটি ধাপে কী হয়, বাদী ও অভিযুক্তের করণীয়।</p><span class="go">দেখুন</span></a>
+  <a class="tile half" href="/settle/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.5" cy="8" r="3"></circle><circle cx="16.5" cy="9" r="2.5"></circle><path d="M3 20c.6-3.4 2.8-5.5 5.5-5.5S13.4 16.6 14 20M14.5 14.8c2.6-.5 4.9 1.4 5.5 5.2"></path></svg><h3>মামলার আগেই সমাধান</h3><p>লিগ্যাল এইডে বিনামূল্যে মধ্যস্থতা, গ্রাম আদালত, আর কোন অপরাধে আপস চলে।</p><span class="go">দেখুন</span></a>
+  <a class="tile half" href="/prepare/"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 5.8v5.7c0 4.4 3 7.9 7 8.9 4-1 7-4.5 7-8.9V5.8L12 3Z"></path></svg><h3>আগে থেকে প্রস্তুত থাকুন</h3><p>আইনজীবীর নম্বর, কাগজপত্র, বিপদের পরিকল্পনা: টিক দেওয়ার চেকলিস্ট।</p><span class="go">দেখুন</span></a></div>
+ </div></section>
+
+ <section class="band dark"><div class="wrap feature">
+  <div><h2 class="h2">অফিসারকে দেখান।</h2><p class="lead ink2">এক ট্যাপে পুরো স্ক্রিনে বড় অক্ষরে আইনের ধারা, বাংলা ও ইংরেজিতে। ভদ্রভাবে, শান্তভাবে, আইন দিয়ে কথা বলুন।</p>
+   <div class="points"><div><b>সরকারি পাঠসহ</b><span class="ink2">প্রতিটি লাইনের নিচে আইনের পূর্ণ পাঠ খুলে দেখানো যায়।</span></div><div><b>স্ক্রিন জেগে থাকে</b><span class="ink2">দেখানোর সময় ফোন ঘুমিয়ে পড়বে না।</span></div></div>
+   <p style="margin-top:28px"><button class="pill lg" data-officer="being-arrested">চেষ্টা করে দেখুন</button></p></div>
+  <div class="card-xl"><div class="tag">ফোন তল্লাশি</div><div class="big">সংবিধানের ৪৩ অনুচ্ছেদ আমার যোগাযোগের গোপনীয়তা রক্ষা করে। কোন আইনের কোন ধারায় আমার ফোন দেখছেন, জানাবেন কি?</div><div class="en">Article 43 of the Constitution protects the privacy of my communications. Which section of which law allows you to check my phone?</div><div class="cite">সংবিধান, অনুচ্ছেদ ৪৩(খ)</div></div>
+ </div></section>
+
+ <section class="band alt"><div class="wrap">
+  <div class="head"><div><h2 class="h2">২৪ ঘণ্টার ঘড়ি।</h2><p class="lead">গ্রেফতারের সময় দিন। আমরা দেখাব কখন পরিবারকে জানানোর সময় শেষ হয়, আর কখনের মধ্যে ম্যাজিস্ট্রেটের সামনে হাজির করতেই হবে।</p></div></div>
+  <div class="clock"><div class="panel"><small class="ink2" id="cLabel">ম্যাজিস্ট্রেটের সামনে হাজির করার বাকি সময়</small><div class="cnum" id="cNum">১৮:৫৯</div><div class="meter"><i id="cBar" style="width: 100%; background: var(--ink);"></i><span style="left:50%"></span></div><div class="mlabels"><span>গ্রেফতার</span><span>১২ ঘণ্টা</span><span>২৪ ঘণ্টা</span></div>
+ <div class="field"><label for="arrestAt">গ্রেফতারের সময় (উদাহরণ হিসেবে ৫ ঘণ্টা আগের সময় দেওয়া আছে)</label><input type="datetime-local" id="arrestAt"></div></div>
+ <div class="panel"><div class="facts" id="cFacts"><div><span>গ্রেফতার</span><b class="">বৃহস্পতি ৩ ডিসে, ১২:২২ PM</b></div><div><span>পরিবারকে জানানোর শেষ সময় (৪৬ক)</span><b class="ok">শুক্র ৪ ডিসে, ১২:২২ PM</b></div><div><span>আইনজীবী/আত্মীয়ের সাথে দেখা, সম্ভব হলে</span><b class="">শুক্র ৪ ডিসে, ১২:২২ AM</b></div><div><span>ম্যাজিস্ট্রেটের সামনে হাজিরা (৩৩(২))</span><b class="ok">শুক্র ৪ ডিসে, ১২:২২ PM</b></div></div><p class="note">যাতায়াতের সময় ২৪ ঘণ্টার বাইরে ধরা হয় (সংবিধান ৩৩(২), ফৌজদারি কার্যবিধি ৬১)। নির্ধারিত সময় পেরিয়ে গেলে আইনজীবীর মাধ্যমে হাইকোর্টে হেবিয়াস কর্পাস রিট করা যায় (অনুচ্ছেদ ১০২)।</p></div></div>
+ </div></section>
+
+ <section class="band"><div class="wrap">
+  <div class="head"><div><h2 class="h2">আপনার মৌলিক অধিকার।</h2><p class="lead">সংবিধানের তৃতীয় ভাগ সবার জন্য। এগুলো জানলে ভয় কমে।</p></div><div class="rnav"><button data-rail="-1" aria-label="Previous">‹</button><button data-rail="1" aria-label="Next">›</button></div></div>
+  <div class="rail" id="rail"><button class="rcard" data-p="const-31"><small>সংবিধান, অনুচ্ছেদ ৩১</small><h3>আইনের আশ্রয় লাভের অধিকার</h3><p>বাংলাদেশে অবস্থানরত প্রত্যেকের কেবল আইন অনুযায়ী ব্যবহার লাভের অধিকার আছে। আইন অনুযায়ী ছাড়া কারও জীবন, স্বাধীনতা, দেহ, সুনাম বা সম্পত্তির ক্ষতিকর কোনো ব্যবস্থা নেওয়া…</p><span class="go">আরও পড়ুন ›</span></button><button class="rcard" data-p="const-32"><small>সংবিধান, অনুচ্ছেদ ৩২</small><h3>জীবন ও ব্যক্তিস্বাধীনতার অধিকার</h3><p>আইন অনুযায়ী ছাড়া কোনো ব্যক্তিকে জীবন বা ব্যক্তিস্বাধীনতা থেকে বঞ্চিত করা যাবে না।</p><span class="go">আরও পড়ুন ›</span></button><button class="rcard" data-p="const-33"><small>সংবিধান, অনুচ্ছেদ ৩৩</small><h3>গ্রেফতার ও আটক সম্পর্কে রক্ষাকবচ</h3><p>(১) গ্রেফতারকৃত ব্যক্তিকে যথাসম্ভব দ্রুত গ্রেফতারের কারণ জানাতে হবে এবং তাঁর পছন্দের আইনজীবীর সাথে পরামর্শ ও আত্মপক্ষ সমর্থনের অধিকার থেকে বঞ্চিত করা যাবে না। (২)…</p><span class="go">আরও পড়ুন ›</span></button><button class="rcard" data-p="const-35"><small>সংবিধান, অনুচ্ছেদ ৩৫</small><h3>বিচার ও দণ্ড সম্পর্কে রক্ষণ; নির্যাতন নিষিদ্ধ</h3><p>কাজ করার সময়ে বলবৎ আইন ছাড়া দণ্ড নয়; একই অপরাধে দুবার দণ্ড নয়; স্বাধীন আদালতে দ্রুত ও প্রকাশ্য বিচারের অধিকার; অভিযুক্ত ব্যক্তিকে নিজের বিরুদ্ধে সাক্ষ্য দিতে বাধ্য…</p><span class="go">আরও পড়ুন ›</span></button><button class="rcard" data-p="const-43"><small>সংবিধান, অনুচ্ছেদ ৪৩</small><h3>গৃহ ও যোগাযোগের রক্ষণ (গোপনীয়তা)</h3><p>রাষ্ট্রের নিরাপত্তা, জনশৃঙ্খলা, জনগণের নৈতিকতা বা জনস্বাস্থ্যের স্বার্থে আইন দ্বারা আরোপিত যুক্তিসঙ্গত বাধা সাপেক্ষে প্রত্যেক নাগরিকের (ক) প্রবেশ, তল্লাশি ও আটক থেকে নিজ…</p><span class="go">আরও পড়ুন ›</span></button><button class="rcard" data-p="const-37"><small>সংবিধান, অনুচ্ছেদ ৩৭</small><h3>সমাবেশের স্বাধীনতা</h3><p>জনশৃঙ্খলা বা জনস্বাস্থ্যের স্বার্থে আইন দ্বারা আরোপিত যুক্তিসঙ্গত বাধা সাপেক্ষে প্রত্যেক নাগরিক শান্তিপূর্ণভাবে ও নিরস্ত্র অবস্থায় সমবেত হতে এবং জনসভা ও শোভাযাত্রায়…</p><span class="go">আরও পড়ুন ›</span></button><button class="rcard" data-p="const-39"><small>সংবিধান, অনুচ্ছেদ ৩৯</small><h3>চিন্তা, বিবেক ও বাকস্বাধীনতা</h3><p>চিন্তা ও বিবেকের স্বাধীনতা নিশ্চিত। রাষ্ট্রের নিরাপত্তা, বিদেশি রাষ্ট্রের সাথে বন্ধুত্বপূর্ণ সম্পর্ক, জনশৃঙ্খলা, শালীনতা বা নৈতিকতা, আদালত-অবমাননা, মানহানি বা অপরাধে…</p><span class="go">আরও পড়ুন ›</span></button><button class="rcard" data-p="const-102"><small>সংবিধান, অনুচ্ছেদ ১০২</small><h3>হাইকোর্ট বিভাগের রিট এখতিয়ার (হেবিয়াস কর্পাসসহ)</h3><p>মৌলিক অধিকার বলবৎ করতে হাইকোর্ট বিভাগ যেকোনো কর্তৃপক্ষকে নির্দেশ দিতে পারে। যেকোনো ব্যক্তির আবেদনে আদালত হেফাজতে থাকা ব্যক্তিকে আদালতে হাজির করার আদেশ দিতে পারে, যাতে…</p><span class="go">আরও পড়ুন ›</span></button></div>
+ </div></section>
+
+ <section class="band alt"><div class="wrap">
+  <div class="head"><div><h2 class="h2">কোন পথ আপনার জন্য?</h2><p class="lead">পুলিশ বা কর্মকর্তা আইন ভাঙলে প্রতিকারের ছয়টি পথ। একাধিক পথও নেওয়া যায়।</p></div><a class="more" href="/help/">অভিযোগের নির্দেশিকা</a></div>
+  <div class="compare"><div class="col "><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 4 7 7M10 7l7 7M11.5 5.5l-5 5 4 4 5-5M8.5 12.5 3 18l3 3 5.5-5.5"></path></svg><h3>ম্যাজিস্ট্রেটকে জানান</h3><dl><dt>কখন</dt><dd>গ্রেফতারের পর প্রথম হাজিরায়</dd><dt>কী করতে পারে</dt><dd>গ্রেফতারের নিয়ম ভাঙা হলে কর্মকর্তার বিরুদ্ধে ব্যবস্থা; নির্যাতন বললে ডাক্তারি পরীক্ষা</dd><dt>আইন</dt><dd>ফৌজদারি কার্যবিধি ৬৭ক, ১৬৭ক; নির্যাতন আইন ৪</dd><dt>কে করতে পারেন</dt><dd>গ্রেফতারকৃত ব্যক্তি বা আইনজীবী</dd></dl></div><div class="col "><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 5.8v5.7c0 4.4 3 7.9 7 8.9 4-1 7-4.5 7-8.9V5.8L12 3Z"></path></svg><h3>আইজিপি অভিযোগ সেল</h3><dl><dt>কখন</dt><dd>অসদাচরণ, ঘুষ, হুমকি</dd><dt>কী করতে পারে</dt><dd>বিভাগীয় তদন্ত ও শাস্তি; ক্ষতিপূরণ নয়</dd><dt>আইন</dt><dd>পুলিশের অভ্যন্তরীণ শৃঙ্খলা</dd><dt>কে করতে পারেন</dt><dd>যে কেউ</dd></dl></div><div class="col "><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"></path></svg><h3>ম্যাজিস্ট্রেট আদালতে নালিশি মামলা</h3><dl><dt>কখন</dt><dd>অবৈধ আটক, আঘাত, চাঁদাবাজি, হয়রানিমূলক তল্লাশি</dd><dt>কী করতে পারে</dt><dd>কর্মকর্তার বিচার ও দণ্ড</dd><dt>আইন</dt><dd>ফৌজদারি কার্যবিধি ২০০; দণ্ডবিধি ২২০, ৩৩০, ৩৪২</dd><dt>কে করতে পারেন</dt><dd>ক্ষতিগ্রস্ত ব্যক্তি</dd></dl></div><div class="col hl"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.3-7.5-10A4.3 4.3 0 0 1 12 7.5 4.3 4.3 0 0 1 19.5 10C19.5 15.7 12 20 12 20Z"></path><path d="M12 10.5v5M9.5 13h5"></path></svg><h3>দায়রা জজ: নির্যাতন আইন</h3><dl><dt>কখন</dt><dd>নির্যাতন বা হেফাজতে মৃত্যু</dd><dt>কী করতে পারে</dt><dd>অন্যূন ৫ বছর দণ্ড ও ক্ষতিপূরণ; বিচার বিভাগীয় তদন্ত; নিরাপত্তা আদেশ</dd><dt>আইন</dt><dd>নির্যাতন ও হেফাজতে মৃত্যু আইন ৪–৭, ১১, ১৫</dd><dt>কে করতে পারেন</dt><dd>ক্ষতিগ্রস্ত, পরিবার বা অন্য কেউ</dd></dl></div><div class="col "><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.5" cy="8" r="3"></circle><circle cx="16.5" cy="9" r="2.5"></circle><path d="M3 20c.6-3.4 2.8-5.5 5.5-5.5S13.4 16.6 14 20M14.5 14.8c2.6-.5 4.9 1.4 5.5 5.2"></path></svg><h3>জাতীয় মানবাধিকার কমিশন</h3><dl><dt>কখন</dt><dd>মানবাধিকার লঙ্ঘন</dd><dt>কী করতে পারে</dt><dd>তদন্ত ও সুপারিশ; বাহিনীর ক্ষেত্রে সরকারের প্রতিবেদন</dd><dt>আইন</dt><dd>মানবাধিকার কমিশন আইন ২০০৯, ১২ ও ১৮</dd><dt>কে করতে পারেন</dt><dd>ক্ষতিগ্রস্ত বা তাঁর পক্ষে যে কেউ</dd></dl></div><div class="col "><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0L5 7Zm14 0-3 6a3 3 0 0 0 6 0l-3-6Z"></path></svg><h3>হাইকোর্টে রিট</h3><dl><dt>কখন</dt><dd>বেআইনি আটক; হাজির না করা; মৌলিক অধিকার লঙ্ঘন</dd><dt>কী করতে পারে</dt><dd>আটক ব্যক্তিকে হাজির ও মুক্তির আদেশ; নির্দেশনা</dd><dt>আইন</dt><dd>সংবিধান অনুচ্ছেদ ১০২</dd><dt>কে করতে পারেন</dt><dd>যে কেউ (হেবিয়াস কর্পাস)</dd></dl></div></div>
+ </div></section>
+
+ <section class="band"><div class="wrap">
+  <div class="head"><div><h2 class="h2">একটি ফোনই যথেষ্ট।</h2></div><a class="more" href="/help/">সব হেল্পলাইন</a></div>
+  <div class="lines"><div class="line"><div class="n ">৯৯৯</div><b>জাতীয় জরুরি সেবা</b><p>জরুরি অবস্থায় পুলিশ, ফায়ার সার্ভিস ও অ্যাম্বুলেন্স</p><a class="call" href="tel:999"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.5l1.8 4.3-2.2 1.6a11 11 0 0 0 6 6l1.6-2.2L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"></path></svg> কল করুন 999</a></div><div class="line"><div class="n ">১৬৪৩০</div><b>জাতীয় আইনগত সহায়তা হেল্পলাইন</b><p>বিনামূল্যে আইনি পরামর্শ এবং অসচ্ছল ব্যক্তির জন্য সরকারি খরচে আইনজীবী; জামিন ও মামলা সংক্রান্ত তথ্য</p><a class="call" href="tel:16430"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.5l1.8 4.3-2.2 1.6a11 11 0 0 0 6 6l1.6-2.2L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"></path></svg> কল করুন 16430</a></div><div class="line"><div class="n ">১০৯</div><b>নারী ও শিশু নির্যাতন প্রতিরোধে জাতীয় হেল্পলাইন</b><p>নারী ও শিশু নির্যাতন, যৌন হয়রানি, বাল্যবিবাহ; সহায়তা ও মনোসামাজিক সেবা</p><a class="call" href="tel:109"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.5l1.8 4.3-2.2 1.6a11 11 0 0 0 6 6l1.6-2.2L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"></path></svg> কল করুন 109</a></div><div class="line"><div class="n ">১০৯৮</div><b>শিশু সহায়তা হেল্পলাইন</b><p>সহিংসতা, নির্যাতন, শোষণ বা বাল্যবিবাহের ঝুঁকিতে থাকা শিশু; যে কেউ জানাতে পারেন</p><a class="call" href="tel:1098"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.5l1.8 4.3-2.2 1.6a11 11 0 0 0 6 6l1.6-2.2L20 15.5V19a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"></path></svg> কল করুন 1098</a></div></div>
+ </div></section>
+
+ <section class="band alt"><div class="wrap">
+  <div class="head"><div><h2 class="h2">আইনে কী বদলেছে।</h2><p class="lead">২০২৫–২৬ সালে গ্রেফতারের নিয়ম অনেক বদলেছে। পুরোনো তথ্যে ভরসা করবেন না।</p></div></div>
+  <div class="news"><div><b>গ্রেফতারের নতুন নিয়ম এখন আইন</b><p>নামফলক, পরিচয়পত্র, সাক্ষীসহ গ্রেফতারি স্মারক, সর্বোচ্চ ২৪ ঘণ্টার মধ্যে পরিবারকে জানানো, গ্রেফতারের সময়েই কারণ জানানো, আইনজীবী ও চিকিৎসা: ফৌজদারি কার্যবিধি ৪৬ক–৪৬ঙ ও ৫৪ক, ২০২৬ সালের ১১ নং আইনে স্থায়ী।</p></div><div><b>৫৪ ধারায় গ্রেফতার সীমিত</b><p>৭ বছর পর্যন্ত সাজার অপরাধে বিশ্বাসের কারণ ও গ্রেফতারের প্রয়োজনীয়তা দুটোই লাগবে, কারণ লিখিতভাবে।</p></div><div><b>রিমান্ড সর্বমোট ১৫ দিন</b><p>একটি মামলায় পুলিশ হেফাজত কখনোই সর্বমোট ১৫ দিনের বেশি নয়; আগে ও পরে ডাক্তারি পরীক্ষা (ধারা ১৬৭)।</p></div><div><b>মানবাধিকার কমিশন আবার ২০০৯ সালের আইনে</b><p>এপ্রিল ২০২৬-এ ২০২৫ সালের অধ্যাদেশ বাতিল; পুলিশ কমিশন ও গুম প্রতিরোধ অধ্যাদেশের মেয়াদ শেষ।</p></div></div>
+ </div></section></main>
+<footer><div class="wrap" id="foot"><p>odhikar.info আইনি তথ্য দেয়, আইনি পরামর্শ নয়। বিপদে নিজের নিরাপত্তাকে সবার আগে রাখুন; শারীরিকভাবে বাধা দেবেন না। জরুরি প্রয়োজনে ৯৯৯ এবং বিনামূল্যে আইনি সহায়তার জন্য ১৬৪৩০ নম্বরে ফোন করুন।</p>
+ <p>আইনের পাঠ: বাংলাদেশ আইন (bdlaws.minlaw.gov.bd), আইন ও সংসদ বিষয়ক বিভাগ। আদালতের নির্দেশনা: বাংলাদেশ বনাম ব্লাস্ট, ৮ এসসিওবি (২০১৬) এডি ১। আইন হালনাগাদ: ১ ডিসেম্বর ২০২৬।</p>
+ <p>odhikar.info একটি স্বাধীন উদ্যোগ। মানবাধিকার সংগঠন অধিকার (odhikar.org)-এর সাথে এর কোনো সম্পর্ক নেই।</p>
+ <div class="fcols">
+  <div><h4>জরুরি</h4><a href="/situation/phone-check/">আমার ফোন দেখতে চাইছে</a><a href="/situation/being-arrested/">আমাকে গ্রেফতার করা হচ্ছে</a><a href="/situation/stopped-on-street/">রাস্তায় পুলিশ আমাকে থামিয়েছে</a><a href="/situation/someone-arrested/">পরিচিত কাউকে গ্রেফতার বা তুলে নেওয়া হয়েছে</a></div>
+  <div><h4>অধিকার ও আইন</h4><a href="/law/">আইনের ধারা</a><a href="/courts/">বিচার ব্যবস্থা</a><a href="/case-journey/">মামলার যাত্রা</a><a href="/settle/">মামলার আগেই সমাধান</a><a href="/prepare/">প্রস্তুত থাকুন</a><a href="/learn/">আদালতের নির্দেশনা</a><a href="/learn/">শব্দকোষ</a></div>
+  <div><h4>সাহায্য</h4><a href="/help/">কোথায় অভিযোগ করবেন</a><a href="/help/">হেল্পলাইন</a><a href="/help/">২৪ ঘণ্টার ঘড়ি</a></div>
+  <div><h4>odhikar.info সম্পর্কে</h4><a href="/about/">উৎস ও পর্যালোচনা</a><a href="/about/">গোপনীয়তা</a></div>
+ </div>
+ <div class="fbot"><span>© ২০২৬ odhikar.info। কোনো অ্যাকাউন্ট নেই, কোনো ট্র্যাকিং নেই।</span><span><button data-act="lang">English</button> · <button data-act="theme">থিম পরিবর্তন</button> · বাংলাদেশ</span></div></div></footer>
+<button class="pill red lg fab" id="fab"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 5.8v5.7c0 4.4 3 7.9 7 8.9 4-1 7-4.5 7-8.9V5.8L12 3Z"></path></svg> জরুরি</button>
 <div class="scrim" id="scrim"></div>
 <section class="sheet" id="sheet" role="dialog" aria-modal="true"></section>
 <section class="officer" id="officer" role="dialog" aria-modal="true"></section>
-<section class="srch" id="srch" role="dialog" aria-modal="true"><div class="wrap"><div class="row"><input type="search" id="q" autocomplete="off"><button class="ib" id="qClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="res" id="res"></div></div></section>
+<section class="srch" id="srch" role="dialog" aria-modal="true"><div class="wrap"><div class="row"><input type="search" id="q" autocomplete="off" placeholder="খুঁজুন: গ্রেফতার, জমি দখল, হুমকি, জামিন…"><button class="ib" id="qClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></div><div class="res" id="res"></div></div></section>
 <div class="cover" id="cover">&nbsp;</div>
 <div class="toast" id="toast"></div>
 <script>
@@ -465,6 +533,17 @@ const BN='০১২৩৪৫৬৭৮৯';
 const toBn=s=>String(s).replace(/[0-9]/g,d=>BN[d]);
 const fromBn=s=>String(s).replace(/[০-৯]/g,d=>BN.indexOf(d));
 const L=(bn,en)=>S.lang==='bn'?bn:en;
+/* ---------- addresses: real paths on the live site, #hash in the preview ---------- */
+const PATHS=!!window.ODHIKAR_PATHS;
+const R2P={home:'/',emergency:'/emergency/',situations:'/situations/',law:'/law/',help:'/help/',learn:'/learn/',about:'/about/',courts:'/courts/',journey:'/case-journey/',settle:'/settle/',prepare:'/prepare/'};
+const P2R=Object.fromEntries(Object.entries(R2P).map(([k,v])=>[v,k]));
+const isRoute=h=>h in R2P||/^s-[\w-]+$/.test(h)||/^p-[\w-]+$/.test(h);
+const pathFor=h=>h.startsWith('s-')?'/situation/'+h.slice(2)+'/':h.startsWith('p-')?'/law/'+h.slice(2)+'/':(R2P[h]||'/');
+function routeFromPath(p){p=(p||'/').replace(/\/index\.html$/,'/');if(!p.endsWith('/'))p+='/';if(P2R[p])return P2R[p];let m=p.match(/^\/situation\/([\w-]+)\/$/);if(m)return 's-'+m[1];m=p.match(/^\/law\/([\w-]+)\/$/);if(m)return 'p-'+m[1];return 'notfound'}
+const curRoute=()=>PATHS?routeFromPath(location.pathname):(((location.hash||'#home').slice(1))||'home');
+const hrefFor=h=>PATHS?pathFor(h):'#'+h;
+function go(h){if(PATHS){history.pushState({},'',pathFor(h));route()}else location.hash=h}
+function fixLinks(root){if(!PATHS||!root)return;root.querySelectorAll('a[href^="#"]').forEach(a=>{const h=a.getAttribute('href').slice(1);if(isRoute(h))a.setAttribute('href',pathFor(h))})}
 const num=s=>S.lang==='bn'?toBn(s):String(s);
 const SUF={A:'ক',B:'খ',C:'গ',D:'ঘ',E:'ঙ'};
 const secLabel=sec=>S.lang==='bn'?toBn(String(sec).replace(/([0-9])([A-E])$/,(m,d,l)=>d+SUF[l])):String(sec).replace(/([0-9])([ক-ঙ])$/,(m,d,l)=>d+'ABCDE'['কখগঘঙ'.indexOf(l)]);
@@ -528,7 +607,7 @@ function chrome(){
  $('#themeBtn').setAttribute('aria-label',L('থিম: ','Theme: ')+({auto:L('স্বয়ংক্রিয়','Auto'),light:L('লাইট','Light'),dark:L('ডার্ক','Dark')})[S.theme]);
  $('#langBtn').textContent=S.lang==='bn'?'EN':'বাংলা';
  $('#ribbon').innerHTML=L('প্রিভিউ সংস্করণ: আইনের পাঠ সরকারি উৎস থেকে নেওয়া; সহজ সারাংশগুলো আইনজীবীর পর্যালোচনাধীন। <a href="#about">বিস্তারিত</a>','Preview: legal text is from the official source; plain-language summaries are under lawyer review. <a href="#about">Learn more</a>');
- const cur=(location.hash||'#home').slice(1).replace(/^s-.*/,'situations').replace(/^(courts|journey|settle|prepare)$/,'learn');
+ const cur=curRoute().replace(/^s-.*/,'situations').replace(/^p-.*/,'law').replace(/^(courts|journey|settle|prepare)$/,'learn');
  $('#gl').innerHTML=NAV.map(n=>`<a href="#${n[0]}" ${cur===n[0]?'aria-current="page"':''}>${L(n[1],n[2])}</a>`).join('');
  $('#fab').innerHTML=ico('shield','')+' '+L('জরুরি','Emergency');
  $('#q').placeholder=L('খুঁজুন: গ্রেফতার, জমি দখল, হুমকি, জামিন…','Search: arrest, land, threat, bail…');
@@ -715,7 +794,7 @@ function situation(id){
   ${s.review_flag?`<p class="note">${L('এই নির্দেশিকা আইনজীবীর অগ্রাধিকারভিত্তিক পর্যালোচনাধীন।','This guide is under priority lawyer review.')}</p>`:''}
  </div>`;
 }
-function provCard(p){return `<button class="prov" data-p="${p.id}"><span class="chip ${p.officer_duty?'duty':''}">${esc(cite(p))}</span><b>${gz(L(p.title_bn,p.title_en))}</b><span>${esc(short(L(p.summary_bn,p.summary_en),150))}</span></button>`}
+function provCard(p){return `<a class="prov" href="#p-${p.id}" data-p="${p.id}"><span class="chip ${p.officer_duty?'duty':''}">${esc(cite(p))}</span><b>${gz(L(p.title_bn,p.title_en))}</b><span>${esc(short(L(p.summary_bn,p.summary_en),150))}</span></a>`}
 
 function law(){
  const laws=[...new Set(S.D.provisions.map(p=>p.law))];
@@ -728,7 +807,7 @@ function filterLaw(){
  const q=norm($('#lawQ').value),f=$('#lawF [aria-pressed=true]').dataset.law;
  const list=S.D.provisions.filter(p=>(!f||p.law===f)&&(!q||idx(p).includes(q)));
  used=new Set();
- $('#lawList').innerHTML=list.length?list.map(provCard).join(''):`<p class="empty">${L('কিছু পাওয়া যায়নি।','Nothing found.')}</p>`;
+ $('#lawList').innerHTML=list.length?list.map(provCard).join(''):`<p class="empty">${L('কিছু পাওয়া যায়নি।','Nothing found.')}</p>`;fixLinks($('#lawList'));
 }
 function help(){
  return `<section class="phead"><div class="wrap"><h1>${L('প্রতিকার ও সাহায্য।','Redress and help.')}</h1><p class="lead">${L('আইন ভাঙা হলে চুপ থাকবেন না। নিরাপদ থাকুন, প্রমাণ রাখুন, সঠিক জায়গায় অভিযোগ করুন।','When the law is broken, you don’t have to stay silent. Stay safe, keep evidence, and complain in the right place.')}</p></div></section>
@@ -762,7 +841,7 @@ function about(){
 }
 /* ---------- courts & case journey ---------- */
 const ccl=p=>{const l=LAW[p.law]||[p.law,p.law,'ধারা','s.'];const sec=secLabel(p.section);if(S.lang==='bn'){const n=l[0].replace(/\s*\(.*?\)/,'').replace(/,\s*[০-৯]+$/,'');return l[2]==='অনুচ্ছেদ'?`${n}, অনুচ্ছেদ ${sec}`:`${n} ${sec}`}return `${l[1].replace(/\s\d{4}$/,'')} ${l[3]} ${sec}`};
-const cc=(id,txt)=>prov(id)?`<button class="cchip" data-p="${id}">${esc(txt||ccl(prov(id)))}</button>`:'';
+const cc=(id,txt)=>prov(id)?`<a class="cchip" href="#p-${id}" data-p="${id}">${esc(txt||ccl(prov(id)))}</a>`:'';
 function courts(){
  const rung=(t,w,d,ch='')=>`<div class="rung"><b>${esc(t)}</b>${w?`<small>${esc(w)}</small>`:''}<p>${gz(d)}</p>${ch?`<div class="cc">${ch}</div>`:''}</div>`;
  const up=t=>`<div class="up" aria-hidden="true">↑ ${esc(t||L('আপিল','Appeal'))}</div>`;
@@ -943,11 +1022,15 @@ function ladder(g){
 }
 function route(){
  if(!S.D)return;
- const h=(location.hash||'#home').slice(1);used=new Set();S.pushed=false;buildG();chrome();clearInterval(S.timer);
- const v=h==='home'||h===''?home():h==='emergency'?emergency():h==='situations'?situations():h.startsWith('s-')?situation(h.slice(2)):h==='law'?law():h==='help'?help():h==='learn'?(S.D.guidelines.length?learn():`<div class="wrap empty">${L('লোড হচ্ছে…','Loading…')}</div>`):h==='about'?about():h==='courts'?courts():h==='journey'?journey():h==='settle'?settle():h==='prepare'?prepare():notfound();
- $('#main').innerHTML=v;$('#gl').classList.remove('open');S.fab=(h==='home'||h==='')?'scroll':(h==='emergency'||h.startsWith('s-'))?'off':'on';fabUpd();
- if(h==='law')filterLaw();if(h==='learn'&&$('#gList'))renderGloss();startClock();
- const same=S.lastRoute===h;motion(h,same);S.lastRoute=h;
+ const h=curRoute();used=new Set();S.pushed=false;buildG();chrome();clearInterval(S.timer);
+ const pre=$('#main').dataset.pre;delete $('#main').dataset.pre;
+ const keep=pre===h&&S.lang==='bn'&&S.lastRoute==null;
+ const v=keep?null:h==='home'||h===''?home():h.startsWith('p-')?provPage(h.slice(2)):h==='emergency'?emergency():h==='situations'?situations():h.startsWith('s-')?situation(h.slice(2)):h==='law'?law():h==='help'?help():h==='learn'?(S.D.guidelines.length?learn():`<div class="wrap empty">${L('লোড হচ্ছে…','Loading…')}</div>`):h==='about'?about():h==='courts'?courts():h==='journey'?journey():h==='settle'?settle():h==='prepare'?prepare():notfound();
+ if(!keep)$('#main').innerHTML=v;$('#gl').classList.remove('open');S.fab=(h==='home'||h==='')?'scroll':(h==='emergency'||h.startsWith('s-'))?'off':'on';fabUpd();
+ if(h==='law'&&!keep)filterLaw();if(h==='learn'&&$('#gList')&&!keep)renderGloss();startClock();
+ if(h.startsWith('p-'))fillOfficial(h.slice(2));
+ setMeta(h);fixLinks($('#main'));fixLinks($('#gl'));fixLinks($('#foot'));
+ const same=S.lastRoute===h||keep;if(keep){S.introDone=true}else motion(h,same);S.lastRoute=h;
  if(!same)window.scrollTo(0,0);
 }
 
@@ -955,9 +1038,52 @@ function route(){
 const anyOpen=()=>['#sheet','#officer','#srch'].some(x=>$(x).classList.contains('on'));
 function pushModal(){if(S.pushed)return;try{history.pushState({sk:1},'');S.pushed=true}catch(e){}}
 function popModal(){if(!S.pushed||anyOpen())return;S.pushed=false;S.skipPop=true;try{history.back()}catch(e){S.skipPop=false}}
-window.addEventListener('popstate',()=>{if(S.skipPop){S.skipPop=false;return}S.pushed=false;if(anyOpen()){$('#sheet').classList.remove('on');$('#srch').classList.remove('on');$('#scrim').classList.remove('on');closeOfficer(true)}});
+window.addEventListener('popstate',()=>{if(S.skipPop){S.skipPop=false;return}S.pushed=false;if(anyOpen()){$('#sheet').classList.remove('on');$('#srch').classList.remove('on');$('#scrim').classList.remove('on');closeOfficer(true);return}if(PATHS&&curRoute()!==S.lastRoute)route()});
 function openSheet(html){pushModal();$('#sheet').innerHTML=`<div class="grab"></div><button class="x" data-close aria-label="Close">✕</button>`+html;$('#sheet').classList.add('on');$('#scrim').classList.add('on');$('#sheet').scrollTop=0}
 function closeSheet(){$('#sheet').classList.remove('on');$('#scrim').classList.remove('on');popModal()}
+function provPage(id){
+ const p=prov(id);if(!p)return notfound();
+ const lang=p.official_text_language==='bn'?L('বাংলা','Bangla'):L('ইংরেজি','English');
+ const sits=S.D.situations.filter(s=>(s.provisions||[]).includes(id));
+ const same=S.D.provisions.filter(x=>x.law===p.law&&x.id!==id);
+ return `<section class="phead"><div class="wrap"><p class="ink2 crumb"><a href="#law">${L('অধিকার ও আইন','Rights and the law')}</a> › ${esc(lawName(p.law))}</p>
+ <h1 class="h1s">${esc(cite(p))}: ${esc(L(p.title_bn,p.title_en))}</h1><p class="lead">${gz(L(p.summary_bn,p.summary_en))}</p>
+ ${p.show_officer_bn?`<p style="margin-top:24px"><button class="pill red lg" data-officerp="${p.id}">${L('অফিসারকে দেখান','Show the officer')}</button></p>`:''}</div></section>
+ <div class="wrap" style="padding-bottom:70px">
+  ${(p.note_bn||p.note)?`<p class="note">${esc(L(p.note_bn||p.note,p.note_en||p.note))}</p>`:''}
+  <div class="sec"><div class="official-h"><span>${L('সরকারি পাঠ','Official text')} (${lang})</span><a href="${esc(p.source_url)}">bdlaws.minlaw.gov.bd ›</a></div>
+  <div class="official" id="offText" lang="${p.official_text_language}">${L('লোড হচ্ছে…','Loading…')}</div></div>
+  ${sits.length?`<div class="sec"><h2>${L('যেসব পরিস্থিতিতে এই ধারা কাজে লাগে','Situations where this section matters')}</h2><ul class="list dot">${sits.map(s=>`<li><a href="#s-${s.id}">${esc(L(s.title_bn,s.title_en))}</a></li>`).join('')}</ul></div>`:''}
+  ${same.length?`<div class="sec"><h2>${esc(lawName(p.law))}: ${L('আরও ধারা','more sections')}</h2><div class="plist">${same.map(provCard).join('')}</div></div>`:''}
+  <p class="note">${L('সারাংশ খসড়া, আইনজীবীর পর্যালোচনাধীন। আইনি তথ্য, আইনি পরামর্শ নয়।','Summary is a draft under lawyer review. Legal information, not legal advice.')}</p>
+ </div>`;
+}
+async function fillOfficial(id){const m=await (S.official||Promise.resolve({}));const el=$('#main #offText');if(el&&curRoute()==='p-'+id)el.textContent=m[id]?.official_text||L('পাঠ লোড করা যায়নি। bdlaws লিংকটি খুলুন।','Couldn’t load the text. Open the bdlaws link.')}
+const clip=(t,n=155)=>{t=String(t||'').replace(/\s+/g,' ').trim();return t.length>n?t.slice(0,n-1).replace(/\s+\S*$/,'')+'…':t};
+const PMETA={
+ home:[['odhikar.info · আইন জানুন। অধিকার বুঝুন। নিরাপদ থাকুন।','odhikar.info · Know the law. Understand your rights. Stay safe.'],['বাংলাদেশের সংবিধান ও আইনে আপনার অধিকার, সহজ বাংলায়। পুলিশের তল্লাশি ও গ্রেফতার, হুমকি, জমি দখল, মিথ্যা মামলা, আদালত ও মামলার ধাপ। প্রতিটি কথার সাথে আইনের ধারা।','Your rights under Bangladesh’s Constitution and laws, in plain language: police searches and arrest, threats, land grabbing, false cases, courts. Every point cites the law.']],
+ emergency:[['জরুরি: পুলিশ থামালে বা গ্রেফতার করলে এখনই কী করবেন','Emergency: what to do right now if police stop or arrest you'],['পুলিশ থামালে, তল্লাশি করলে বা গ্রেফতার করলে কী বলবেন, কী করবেন না, আর আইনের কোন ধারা দেখাবেন।','What to say and not do if police stop, search or arrest you, and which section of law to show.']],
+ situations:[['পরিস্থিতি অনুযায়ী আইনি নির্দেশিকা: পুলিশ, হুমকি, জমি দখল, মিথ্যা মামলা','Legal guides by situation: police, threats, land, false cases'],['পুলিশের তল্লাশি ও গ্রেফতার, হুমকি, জমি দখল, মিথ্যা মামলা, থানা থেকে ডাক: প্রতিটি পরিস্থিতিতে আইন কী বলে ও আপনার করণীয়।','Police searches and arrest, threats, land grabbing, false cases, police summons: what the law says and what to do.']],
+ law:[['আইনের গুরুত্বপূর্ণ ধারা: সংবিধান, ফৌজদারি কার্যবিধি, দণ্ডবিধি, সহজ বাংলায়','Key sections of Bangladesh law, explained simply'],['সংবিধান, ফৌজদারি কার্যবিধি, দণ্ডবিধি, ভূমি অপরাধ আইনসহ গুরুত্বপূর্ণ ধারার সহজ ব্যাখ্যা ও সরকারি পাঠ।','Plain explanations and official text of key sections of the Constitution, CrPC, Penal Code and more.']],
+ help:[['কোথায় অভিযোগ করবেন: পুলিশ, মানবাধিকার কমিশন, বিনামূল্যে আইনি সহায়তা ও হেল্পলাইন','Where to complain: police, human rights commission, free legal aid and helplines'],['পুলিশি হয়রানির অভিযোগ, জাতীয় মানবাধিকার কমিশন, লিগ্যাল এইড ১৬৪৩০, ৯৯৯ ও অন্যান্য হেল্পলাইন।','Complaints about police, the NHRC, legal aid 16430, 999 and other helplines.']],
+ learn:[['আইন শিখুন: আদালত, মামলার ধাপ, আইনি শব্দকোষ ও সুপ্রিম কোর্টের নির্দেশনা','Learn the law: courts, case steps, glossary and Supreme Court guidelines'],['বিচার ব্যবস্থা, মামলার যাত্রা, মামলার আগে মীমাংসা, আইনি শব্দের সহজ মানে ও গ্রেফতার-রিমান্ড নিয়ে সুপ্রিম কোর্টের নির্দেশনা।','How courts work, how a case moves, settling disputes, legal terms and the Supreme Court’s arrest and remand guidelines.']],
+ about:[['odhikar.info সম্পর্কে: উৎস, পর্যালোচনা ও গোপনীয়তা','About odhikar.info: sources, review and privacy'],['odhikar.info একটি স্বাধীন, নির্দলীয় আইনি সচেতনতা উদ্যোগ। তথ্যের উৎস, পর্যালোচনা ও গোপনীয়তা নীতি।','odhikar.info is an independent, non-partisan legal awareness project. Sources, review and privacy.']],
+ courts:[['বাংলাদেশের বিচার ব্যবস্থা কীভাবে কাজ করে: আদালতের ধাপ, ম্যাজিস্ট্রেট ও আপিল','How Bangladesh’s courts work: court levels, magistrates and appeals'],['গ্রাম আদালত থেকে আপিল বিভাগ: ফৌজদারি ও দেওয়ানি আদালত, জুডিশিয়াল ও নির্বাহী ম্যাজিস্ট্রেট, আর রায়ের বিরুদ্ধে কোথায় আপিল করবেন।','From the village court to the Appellate Division: criminal and civil courts, judicial and executive magistrates, and where to appeal.']],
+ journey:[['মামলার ধাপ: এজাহার, চার্জশিট, জামিন, বিচার, রায় ও আপিল, ধাপে ধাপে','How a criminal case moves: FIR, charge sheet, bail, trial, judgment and appeal'],['থানায় মামলা (জিআর) বা আদালতে নালিশি মামলা (সিআর) থেকে রায় পর্যন্ত প্রতিটি ধাপ, সময়সীমা, আর বাদী ও অভিযুক্তের করণীয়।','Every step from a police case or court complaint to judgment, the legal time limits, and what complainants and the accused should do.']],
+ settle:[['মামলার আগেই সমাধান: মধ্যস্থতা, গ্রাম আদালত ও আপসযোগ্য অপরাধ','Settling before a case: mediation, village courts and compoundable offences'],['লিগ্যাল এইডে বিনামূল্যে মধ্যস্থতা, বাধ্যতামূলক মামলাপূর্ব মধ্যস্থতার বিরোধ, গ্রাম আদালত, আর কোন অপরাধে আপস চলে।','Free legal aid mediation, disputes that need pre-case mediation, village courts, and which offences can be settled.']],
+ prepare:[['আগে থেকে প্রস্তুত থাকুন: আইনজীবী, দলিল ও কাগজপত্রের চেকলিস্ট','Be prepared: a checklist for lawyers, documents and emergencies'],['আইনজীবীর যোগাযোগ, জমির দলিল ও খতিয়ান, লেনদেন ও সই, বিপদের প্রস্তুতি: টিক দেওয়ার চেকলিস্ট।','Lawyer contacts, land papers, money and signatures, emergency plans: a checklist to tick off.']]};
+function pageMeta(h){
+ if(h.startsWith('s-')){const s=sit(h.slice(2));if(s){const om=L(s.officer_must_bn,s.officer_must_en)||[];const d=L(s.legal_position_bn,s.legal_position_en)||[teaser(s),om.length?L('পুলিশকে যা মানতে হবে: ','What police must do: ')+om.slice(0,2).join(L('; ','; ')):''].filter(Boolean).join(' ');return[L(s.title_bn,s.title_en)+L(': আইন কী বলে, কী করবেন',': what the law says, what to do'),clip(d)]}}
+ if(h.startsWith('p-')){const p=prov(h.slice(2));if(p)return[cite(p)+': '+L(p.title_bn,p.title_en),clip(L(p.summary_bn,p.summary_en))]}
+ const m=PMETA[h];if(m)return[L(m[0][0],m[0][1]),L(m[1][0],m[1][1])];
+ return[L('পাতা পাওয়া যায়নি','Page not found'),'']}
+function setMeta(h){
+ const [t,d]=pageMeta(h);const title=h==='home'?t:t+' | odhikar.info';document.title=title;
+ const set=(sel,attr,val)=>{const el=document.head.querySelector(sel);if(el&&val)el.setAttribute(attr,val)};
+ set('meta[name="description"]','content',d);set('meta[property="og:title"]','content',title);set('meta[property="og:description"]','content',d);
+ if(PATHS){const u='https://odhikar.info'+pathFor(h);set('link[rel="canonical"]','href',u);set('meta[property="og:url"]','content',u)}
+ const r=document.head.querySelector('meta[name="robots"]');if(h==='notfound'){if(!r){const m=document.createElement('meta');m.name='robots';m.content='noindex';document.head.appendChild(m)}}else if(r)r.remove();
+}
 async function showProv(id){
  const p=prov(id);if(!p)return;used=new Set();
  const lang=p.official_text_language==='bn'?L('বাংলা','Bangla'):L('ইংরেজি','English');
@@ -1009,12 +1135,13 @@ function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');setT
 /* ---------- events ---------- */
 document.addEventListener('click',async e=>{
  const t=e.target.closest('button,a');if(!t)return;
- if(t.dataset.p){$('#srch').classList.remove('on');showProv(t.dataset.p);return}
+ if(t.dataset.p){e.preventDefault();$('#srch').classList.remove('on');showProv(t.dataset.p);return}
  if(t.dataset.g!=null&&t.dataset.g!==''){$('#srch').classList.remove('on');showGloss(+t.dataset.g);return}
  if(t.dataset.officer){officerFor(t.dataset.officer);return}
  if(t.dataset.officerp){const p=prov(t.dataset.officerp);const m=await (S.official||Promise.resolve({}));officer([{bn:p.show_officer_bn,en:p.show_officer_en,cite:citeBoth(p),text:m[p.id]?.official_text}],L('অফিসারকে দেখান','Show the officer'));return}
  if(t.hasAttribute('data-oclose')){closeOfficer();return}
  if(t.hasAttribute('data-close')){closeSheet();return}
+ if(PATHS&&t.tagName==='A'&&!t.dataset.jump&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!t.target){const raw=t.getAttribute('href')||'';const h=raw.startsWith('#')&&isRoute(raw.slice(1))?raw.slice(1):raw.startsWith('/')&&!raw.startsWith('//')?routeFromPath(raw.split('#')[0]):null;if(h&&h!=='notfound'){e.preventDefault();if(t.hasAttribute('data-qc')){S.pushed=false;closeSearch()}if(anyOpen()){closeSheet();closeOfficer()}go(h);return}}
  if(t.hasAttribute('data-qc')){S.pushed=false;closeSearch();return}
  if(t.dataset.rail){const r=$('#rail');r.scrollBy({left:+t.dataset.rail*r.clientWidth*.8,behavior:'smooth'});return}
  if(t.dataset.speak){const s=sit(t.dataset.speak);try{const u=new SpeechSynthesisUtterance(L(s.say_bn,s.say_en));u.lang=S.lang==='bn'?'bn-BD':'en-GB';speechSynthesis.cancel();speechSynthesis.speak(u)}catch(err){toast(L('এই ব্রাউজারে পড়ে শোনানো যায় না','Read-aloud isn’t available here'))}return}
@@ -1028,8 +1155,8 @@ document.addEventListener('click',async e=>{
  if(t.dataset&&t.dataset.act==='prepreset'){if(confirm(L('তালিকার সব টিক মুছে দেবেন?','Clear all ticks?'))){store.set('sk-prep','');route()}return}
  if(t.dataset&&t.dataset.jrole){S.jrole=t.dataset.jrole;const j=document.querySelector('.journey');if(j)j.dataset.role=S.jrole;document.querySelectorAll('#jseg button').forEach(b=>b.setAttribute('aria-pressed',b===t));return}
  if(t.dataset&&t.dataset.jump){e.preventDefault();const el=document.getElementById(t.dataset.jump);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});return}
- if(t.id==='fab'){location.hash='emergency';return}
- if(t.id==='exitBtn'){$('#cover').classList.add('on');closeOfficer();closeSheet();closeSearch();try{history.replaceState(null,'',location.pathname)}catch(err){}document.title='New Tab';return}
+ if(t.id==='fab'){go('emergency');return}
+ if(t.id==='exitBtn'){$('#cover').classList.add('on');closeOfficer();closeSheet();closeSearch();try{history.replaceState(null,'',PATHS?'/':location.pathname)}catch(err){}document.title='New Tab';return}
 });
 $('#cover').addEventListener('dblclick',()=>{$('#cover').classList.remove('on');document.title='odhikar.info';route()});
 document.addEventListener('change',e=>{if(e.target&&e.target.dataset&&e.target.dataset.prep)prepUpd()});
@@ -1044,15 +1171,18 @@ window.addEventListener('scroll',fabUpd,{passive:true});
 /* ---------- boot ---------- */
 chrome();
 try{const f=document.createElement('link');f.rel='stylesheet';f.href='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap';document.head.appendChild(f)}catch(e){}
-const get=n=>fetch(`data/${n}.json`).then(r=>{if(!r.ok)throw new Error(n);return r.json()});
+if(PATHS&&location.hash&&isRoute(location.hash.slice(1))){try{history.replaceState(null,'',pathFor(location.hash.slice(1)))}catch(e){}}
+const get=n=>fetch(`${PATHS?'/':''}data/${n}.json`).then(r=>{if(!r.ok)throw new Error(n);return r.json()});
 Promise.all(['provisions','situations','helplines'].map(get))
  .then(([provisions,situations,helplines])=>{S.D={provisions,situations,helplines,glossary:[],guidelines:[]};route();
-  S.lazy=Promise.all([get('glossary'),get('guidelines')]).then(([g,gl])=>{S.D.glossary=g;S.D.guidelines=gl;const h=location.hash.slice(1);if(h==='learn'||((!MOTION||CALM(h))&&scrollY<40&&!anyOpen()))route()}).catch(()=>{});
+  window.__pre=()=>Promise.all([S.lazy,S.official]).then(()=>{route();return new Promise(r=>setTimeout(r,120))});
+  S.lazy=Promise.all([get('glossary'),get('guidelines')]).then(([g,gl])=>{S.D.glossary=g;S.D.guidelines=gl;const h=curRoute();if(h==='learn'||((!MOTION||CALM(h))&&scrollY<40&&!anyOpen()))route()}).catch(()=>{});
   S.official=get('official-text').then(a=>{const m={};a.forEach(x=>m[x.id]=x);return m}).catch(()=>({}));})
  .catch(()=>{$('#main').innerHTML=`<div class="wrap empty">${L('তথ্য লোড করা যায়নি। পাতাটি আবার খুলুন। জরুরি প্রয়োজনে ৯৯৯, আইনি সহায়তা ১৬৪৩০।','Couldn’t load the data. Please reopen the page. Emergency 999, legal aid 16430.')}</div>`});
 }
 </script>
 <script>if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js').catch(()=>{})})}</script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7387647e65024b35bc2e509bc3074db8"}'></script><!-- End Cloudflare Web Analytics -->
-</body>
-</html>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;7387647e65024b35bc2e509bc3074db8&quot;}"></script><!-- End Cloudflare Web Analytics -->
+
+
+</body></html>

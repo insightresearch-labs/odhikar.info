@@ -1,5 +1,5 @@
 // odhikar.info offline support: the site keeps working without internet after the first visit.
-const VERSION = 'odhikar-2026-12-03-2';
+const VERSION = 'odhikar-20261203-1723';
 const CORE = ['/', '/index.html', '/manifest.webmanifest', '/icons/favicon.svg', '/icons/icon-192.png',
   '/data/provisions.json', '/data/situations.json', '/data/helplines.json',
   '/data/glossary.json', '/data/guidelines.json', '/data/official-text.json'];
@@ -18,9 +18,9 @@ self.addEventListener('fetch', e => {
   const fonts = url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com';
   if (url.origin !== location.origin && !fonts) return;
   if (req.mode === 'navigate') {
-    // Network first for the page, so updates arrive; cached copy when offline.
-    e.respondWith(fetch(req).then(r => { const c = r.clone(); caches.open(VERSION).then(x => x.put('/index.html', c)); return r; })
-      .catch(() => caches.match('/index.html')));
+    // Network first for each page, so updates arrive; that page's cached copy (or the home page, which can show any page) when offline.
+    e.respondWith(fetch(req).then(r => { if (r.ok) { const c = r.clone(); caches.open(VERSION).then(x => x.put(req, c)); } return r; })
+      .catch(() => caches.match(req).then(hit => hit || caches.match('/') || caches.match('/index.html'))));
     return;
   }
   // Everything else: serve from cache at once, refresh in the background.
